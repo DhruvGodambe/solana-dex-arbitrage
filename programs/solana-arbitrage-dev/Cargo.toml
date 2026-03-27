@@ -1,0 +1,28 @@
+[package]
+name = "solana-arbitrage-dev"
+version = "0.1.0"
+description = "Created with Anchor"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "solana_arbitrage_dev"
+
+[features]
+default = []
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+devnet = ["raydium-cpmm-cpi/devnet"]
+
+[dependencies]
+anchor-lang = "=0.31.0"
+anchor-spl = { version = "=0.31.0", features = ["memo"] }
+raydium-cpmm-cpi = { git = "https://github.com/raydium-io/raydium-cpi", package = "raydium-cpmm-cpi", branch = "anchor-0.31.0" }
+bytemuck = { version = "1.13.1", features = ["derive", "min_const_generics"] }
+raydium-amm-cpi = { git = "https://github.com/raydium-io/raydium-cpi", package = "raydium-amm-cpi", branch = "anchor-0.31.0" }
+
+
+[dev-dependencies]
+litesvm = "0.6.1"
