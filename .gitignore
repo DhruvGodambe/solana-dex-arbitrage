@@ -7,4 +7,4 @@ test-ledger
 .yarn
 
 scripts/deployer.json
-scripts/my-Keypair.json
+scripts/my-keypair.json
