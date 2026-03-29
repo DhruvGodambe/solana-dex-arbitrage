@@ -10,7 +10,7 @@ use raydium_cpmm_cpi::{
 pub mod instructions;
 use instructions::*;
 
-declare_id!("AkgSpgZ8nK3cw4Jt7J3guAsifTC84DgHU3BEEN8zB2Xj");
+declare_id!("4bhwsZSs25f7DtSzDvBspwQ78LaDnGUniqtoiZK8q8Lm");
 
 #[program]
 pub mod solana_arbitrage_dev {

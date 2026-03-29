@@ -1,5 +1,4 @@
 [toolchain]
-anchor_version = "0.31.0"
 package_manager = "yarn"
 
 [features]
@@ -7,7 +6,7 @@ resolution = true
 skip-lint = false
 
 [programs.mainnet]
-solana_arbitrage_dev = "EqURr3tcP8oRZMUQt23bMzrysrXa7LucPYR8RSTea7fb"
+solana_arbitrage_dev = "4bhwsZSs25f7DtSzDvBspwQ78LaDnGUniqtoiZK8q8Lm"
 
 [registry]
 url = "https://api.apr.dev"
