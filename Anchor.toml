@@ -1,18 +1,17 @@
 [toolchain]
-package_manager = "yarn"
 
 [features]
 resolution = true
 skip-lint = false
 
-[programs.mainnet]
-solana_arbitrage_dev = "4bhwsZSs25f7DtSzDvBspwQ78LaDnGUniqtoiZK8q8Lm"
+[programs.devnet]
+solana_arbitrage_dev = "3qFFQZg7htFMbtgRGyU6FfQPREvtFXCUwmmu1Dv4nuDy"
 
 [registry]
 url = "https://api.apr.dev"
 
 [provider]
-cluster = "mainnet"
+cluster = "devnet"
 wallet = "~/solana-arbitrage-dev/scripts/deployer.json"
 
 [scripts]
