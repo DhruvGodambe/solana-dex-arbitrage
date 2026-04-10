@@ -23,7 +23,7 @@ raydium-cpmm-cpi = { git = "https://github.com/raydium-io/raydium-cpi", package 
 bytemuck = { version = "1.13.1", features = ["derive", "min_const_generics"] }
 raydium-amm-cpi = { git = "https://github.com/raydium-io/raydium-cpi", package = "raydium-amm-cpi", branch = "anchor-0.30.1" }
 whirlpool-cpi = { git = "https://github.com/orca-so/whirlpool-cpi", branch = "anchor/0.30.1" }
-proc-macro2 = "=1.0.94"
+proc-macro2 = "=1.0.106"
 
 solana-program = ">=1.18, <2"
 
