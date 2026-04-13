@@ -6,5 +6,6 @@ node_modules
 test-ledger
 .yarn
 
-./scripts/deployer.json
-./scripts/my-keypair.json
+.env
+scripts/deployer.json
+scripts/my-keypair.json
